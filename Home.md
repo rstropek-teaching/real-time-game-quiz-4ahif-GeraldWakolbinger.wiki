@@ -9,8 +9,9 @@ A player selects two Elements which then get swapped, as long as one player has 
 The game is planned to be implemented with the help of Phaser.io and therefore will support rather fancy graphics when compared to ascii-graphic games.
 
 ### Is there going to be another gamemode too?
-Yes, it is, however the focus is set on the basic game at first but as soon as that is finished the implementation of the "Lightning-mode" starts.
-Basic: After an unsuccessful swap the elements don't go back to their original position immediently 
-After a player swaps two elements of the gameboard a short timer starts running, while this timer is running the players are still allowed to keep swapping until time runs out and the swapped element goes back to it's original position step by step while the element is going back it is locked and no further swaps can be made with it. If 3 or more elements are in one line on any moment during the swapping processes they get eliminated.
+Yes, it is, however the focus is set on the basic game at first but as soon as the basic game is finished the implementation of the "Sticky-mode" starts.
+#### Sticky-mode: 
+After an unsuccessful swap the elements don't go back to their original position immediately, however a time starts running for each element, and as long as it doesn't run out the element sticks to it's position. Therefore it's possible for the player to switch multiple elements while the first one is still in it's swapped position. In order to make the mode not too easy swapped elements are locked and cannot be swapped multiple times. If 3 or more elements are in one line on any moment during the swapping processes they get eliminated. 
+
 
  
